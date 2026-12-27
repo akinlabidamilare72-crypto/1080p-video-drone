@@ -6,7 +6,7 @@
 
 decided to go with a 1080p camera instead of the initial 4k to reduce weight increase life span and complexity also decided to go for a 3s 18650 instead of 3s LiPo battery pack to extend flight time to about 10 min removed the follow me feature to reduce weight to and went through the parts list had a few Issues withe some parts because I wanted to use both a controller and a mobile device to control the drone still hasn't resolved the parts issue
 ## progress photo
-<img width="670" height="223" alt="image" src="https://github.com/user-attachments/assets/46784a0b-88e5-4ac6-8660-8b066f3ffbd6" />
+(<img width="670" height="223" alt="image" src="https://github.com/user-attachments/assets/46784a0b-88e5-4ac6-8660-8b066f3ffbd6" />)
 
  ## Entry 2 - exploring custom pcb (1h 26m)
 
@@ -14,5 +14,5 @@ decided to go with a 1080p camera instead of the initial 4k to reduce weight inc
 
 exploring a custom pcb instead of stacks of motherboards to reduce complexity and make it light I'm still not sure if it will work yet and I'm still exploring options found out that I can use a costom pcb which will significantly cut the cost the design should look similar the the initial drone flight controller
 
- **What the PCB should look like (AI)**<img width="908" height="803" alt="image" src="https://github.com/user-attachments/assets/e5e5ca58-aa70-44a4-993b-58f4412d46f1" />
+ **What the PCB should look like (AI)**(<img width="908" height="803" alt="image" src="https://github.com/user-attachments/assets/e5e5ca58-aa70-44a4-993b-58f4412d46f1" />)
 
