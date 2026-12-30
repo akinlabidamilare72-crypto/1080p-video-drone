@@ -1,0 +1,12 @@
+item,category,part_or_model,qty,unit_cost_usd,total_cost_usd,weight_g,power_or_interface,notes
+Frame,Airframe,HappyModel Crux35 3.5-inch Frame,1,0.00,0.00,0.0,M2 25.5x25.5mm stack,Verify exact vendor price in Forge cart
+Flight Controller & ESC,AIO,25.5x25.5mm 3S 15-20A 4-in-1 AIO,1,0.00,0.00,0.0,3S VBAT / DShot / UART,Confirm BEC headroom or add dedicated 5V buck
+Motors,Propulsion,1204 or 1303.5 3800KV Brushless Motor,4,0.00,0.00,0.0,3-pin ESC pads,Match to 3S1P endurance target
+Propellers,Propulsion,3520 2-Blade Propellers (set),1,0.00,0.00,0.0,1.5mm/T-mount,Low-pitch efficiency focus
+RC Receiver,Control Link,RadioMaster RP1 ELRS 2.4GHz Receiver,1,0.00,0.00,0.0,CRSF UART (5V/GND/TX/RX),Pairs with RadioMaster Pocket
+Compute / Video Stream,Broadcast,Raspberry Pi Zero 2 W,1,0.00,0.00,0.0,5V USB/GPIO + Wi-Fi,RTSP/WebRTC stream to laptop OBS
+Camera,Broadcast,Raspberry Pi Camera Module,1,0.00,0.00,0.0,CSI ribbon,Custom mount for Crux35 front/canopy
+Storage,Broadcast,microSD Card (OS & local buffer),1,0.00,0.00,0.0,SDIO,Optional if already owned
+Battery Cells,Power,Molicel P28A 18650 (3S1P pack),3,0.00,0.00,145.0,XT30 + 3S JST-XH balance,Verify cell/pack cost & spot-weld/lead parts
+Power Accessories,Power,XT30 connector / 3S balance lead / heatshrink,1,0.00,0.00,0.0,12.6V max,Include spare fuse/buck only if AIO 5V is weak
+Mounting & Hardware,Mechanical,3D-printed Pi/cam mount + M2 standoffs/straps,1,0.00,0.00,0.0,Hardware,Keep prop clearance & Pi airflow
