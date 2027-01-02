@@ -1,2 +1,16 @@
-# 1080p-video-drone
-a 1080p drone for making videos 
+# 1080p-video-drone-overview
+a 1080p drone for making videos(live streaming, short cinematic videos, FPV videos, drone view videos, etc)
+it has been a very long dream of mine to make a drone and fly one but I never expected how complex it would become mostly because of funding limits and the standards I wanted the drone to meet cause i wanted it to be high quality but affordable at first I wanted a 4k camera but I had to cancel cause of affordability and hardware issues so I decided to go for 1080p which in my opinion is the sweet spot for high quality and affordable so I went with that so we want a drone with 1080p streaming so I went with a 5MP camera for around 30FPS and another problem is how will I get the video to my PC or streaming device so I decided to go with the raspberry pi zero W cause it can connect to the camera and stream it over wifi directly into OBS Studio with low-latency.
+
+# Core Architecture 
+**Frame and Propulsion:** for the frame I went with the happyModel Crux35 3.5-inch carbon frame the blades are the 3520 2-blade props for increased flight time cause I herd that it could increase the flight time to around 10 mins and finally the motors are 4 1303.5 3800KV brushless motors.
+**Flight Stack and Control:** this was the place i got stuck cause when I was first browsing for flight controllers the ones I found that were compatible were too expensive after a while of no reward I decided to go the custom PCB rout i worked on that for a couple of weeks and found out that there is no difference between the custom PCB and those expensive ones, so I searched a bit more and found the DarwinFPV F411 15A 1-3S AIO (25.5*25.5) which fits perfectly in the 3 Inch frame and the controller is the RadioMaster RP1 V2 ELRS 2.4GHZ with the receiver but I'm not sure I'll be able to get it cause it's too expensive (around $78) so I'm thinking of either buying a used one or asking for an increase ti the grant what ever works out.
+**1080p Streaming Stack:** I'm using a bare Raspberry pi Zero 2 W (sc1176) with a 5MP OV56647 Mini-CSI camera (15cm ribbon) as the camera and for the storage a 32 GB microSD.
+**Power System:** a custom 3s1P 18650 2000mAh pack soldered on together my a connector strip or a soldering wire using a XT30 plug to connect it to the AIO and 3S JST-XH balance leads and a small buck converter the Mimi560 5V 3A buck converter to supply power to the pi so wifi bursts doesn't brown out the clight controller cause it was ment to be connected to the 5v rail of the flight controller but it's not strong enough to supply the pi.
+
+# Major and Minor Challenges I Faced and How I Overcame Them
+* I couldn't find the Pi Zero 2w on aliexpress at an affordable price so I increased my search radius after considering other ways to stream and record the video to other verified vendors and got it from Pimoroni fro £12.00
+* the total price of the drone pars was getting close to 400$ which was way over my grant budget so I removed the extras and flight controller to reduce the cost to around $180.49 which is still steep considering that I haven't added batteries the pi that isn't in aliexpress and removed the radiomaster controller 
+
+# AI Disclosure 
+I used AI to slim down my parts list check parts compatibility, power stability, flight time, and video feed path
